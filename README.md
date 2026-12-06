@@ -13,7 +13,7 @@ Full AD exploitation lab: Kerberoasting, AS-REP Roasting, Pass-the-Hash, Pass-th
 
 6+ years federal infrastructure (US Dept. of Veterans Affairs). Pursuing OSCP+. Active Directory is the highest-weight domain on the OSCP+ exam (40/100 points). This project exists to ensure mastery before the exam.
 
-## Scope
+## Scope / 範囲
 
 | Attack | Technique | MITRE | Tool |
 |--------|-----------|-------|------|
@@ -24,7 +24,7 @@ Full AD exploitation lab: Kerberoasting, AS-REP Roasting, Pass-the-Hash, Pass-th
 | DCSync | Replicate all domain creds via DRSUAPI | T1003.006 | Mimikatz / secretsdump.py |
 | BloodHound | Attack path analysis (shortest path to DA) | N/A | BloodHound + SharpHound |
 
-## Attack Chain
+## Attack Chain / 攻撃チェーン
 
    Workstation (user: john)
 │
@@ -44,21 +44,21 @@ Full AD exploitation lab: Kerberoasting, AS-REP Roasting, Pass-the-Hash, Pass-th
 └── Domain Admin / Domain Controller
 
 
-## Lab Setup
+## Lab Setup / ラブ構成
 
 - Samba DC (Rocky Linux) or Windows Server 2022
 - 2 workstations (Windows 11 VMs)
 - BloodHound CE + SharpHound
 - Impacket suite + Rubeus
 
-## Exam Mapping
+## Exam Mapping / 試験対応
 
 | Cert | Objective | Weight |
 |------|-----------|--------|
 | **OSCP+** | **Active Directory (dedicated domain)** | **40/100 points (26%)** |
 | Pentest+ V3 | Domain 5, Obj 5.2 (Lateral Movement) | 14% of exam |
 
-## Status
+## Status / 状況
 
 🚧 In progress — Session 1: Samba DC setup + initial enumeration
 
